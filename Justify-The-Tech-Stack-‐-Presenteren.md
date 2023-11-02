@@ -1,2 +1,2 @@
-## 2/11/23
+## Woensdag - 2/11/23
 Op de woensdag was het zover om ons onderzoek te presenteren aan de squad. Ik zat in een groepje samen met een aantal mensen die ook Vue.js en Hygraph hadden als CMS en framework en we hadden gelijke bevindingen. Het was leuk om iedereen zijn of haar onderzoek te horen. De PowerPoint wat ik heb gebruikt, kun je hier lezen: [Justifying the Teck stack.pptx](https://github.com/Amberhva/choices-choices-justify-your-tech-stack/files/13238614/Justifying.the.Teck.stack.pptx)
