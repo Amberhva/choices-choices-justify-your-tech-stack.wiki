@@ -36,4 +36,9 @@ Uit de test is gebleken dat er een aantal dingen zijn waar de performance nog op
 
 De toegankelijkheid mag ook verbeterd worden. Het zijn gelukkig wel kleine dingen wat snel en makkelijk op te lossen is.
 
+## JavaScript disabled
+Ik wist dat Vue.js een puur JavaScript-framework is en dat dit een groot probleem gaat zijn voor de oudere doelgroep die misschien oudere devices hebben. Zij zouden de website niet kunnen bezoeken. De jongere doelgroep dan weer wel vanwege de snellere devices.
+
+![image](https://github.com/Amberhva/choices-choices-justify-your-tech-stack/assets/112861033/b79eaa3d-486b-4b29-b6a0-4ba4a656dfe8)
+
 
