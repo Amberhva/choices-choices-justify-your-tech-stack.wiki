@@ -6,8 +6,7 @@ Uit deze test kwam een hele matige score. Ik heb tijdens deze test nog geen data
 
 ![image](https://github.com/Amberhva/choices-choices-justify-your-tech-stack/assets/112861033/092cdbb1-2b46-4927-9118-1ab37fe270a9)
 
-## Performance verbeteren
-
+## Performance
 ![image](https://github.com/Amberhva/choices-choices-justify-your-tech-stack/assets/112861033/d9d54f31-3f2e-44bc-b59f-f64dc3ecb4f7)
 
 ![image](https://github.com/Amberhva/choices-choices-justify-your-tech-stack/assets/112861033/7d0dafe9-4d95-4a00-a290-0cae8f2f38a4)
@@ -29,3 +28,12 @@ Uit de test is gebleken dat er een aantal dingen zijn waar de performance nog op
 }
 ```
 * Page prevented back/forward cache restoration - Ik weet niet wat dit precies inhoudt na het inlezen van deze bron, maar het heeft te maken met de navigatie: [Bron](https://developer.chrome.com/docs/lighthouse/performance/bf-cache/?utm_source=lighthouse&utm_medium=devtools)
+
+## Toegankelijkheid
+![image](https://github.com/Amberhva/choices-choices-justify-your-tech-stack/assets/112861033/3251aeec-46b4-49ec-a36d-2c3f5e13f61e)
+
+![image](https://github.com/Amberhva/choices-choices-justify-your-tech-stack/assets/112861033/b6a14e6c-0cd8-40e1-b8dd-5055c360382c)
+
+De toegankelijkheid mag ook verbeterd worden. Het zijn gelukkig wel kleine dingen wat snel en makkelijk op te lossen is.
+
+
